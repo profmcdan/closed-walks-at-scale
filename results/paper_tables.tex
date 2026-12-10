@@ -1,0 +1,109 @@
+\begin{table*}[t]
+\caption{Test graphs and their pruned versions (accounts in components of more than one node, and the edges inside those components).}
+\label{tab:data}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{1.5cm}p{1.6cm}p{1.6cm}p{1.6cm}p{1.2cm}p{1.6cm}p{1.6cm}p{1.6cm}}
+\toprule
+Set & Accounts & Edges & Pruned accounts & Pruned (\%) & Pruned edges & Decayed edges & Decayed pruned accounts\\
+\midrule
+HI-Small & 515,088 & 647,939 & 23,247 & 4.5 & 31,411 & 483,972 & 4,086\\
+LI-Small & 705,907 & 880,800 & 26,355 & 3.7 & 34,135 & 704,333 & 6,636\\
+HI-Medium & 2,077,023 & 2,998,917 & 167,625 & 8.1 & 260,854 & 1,783,617 & 4,065\\
+LI-Medium & 2,032,095 & 2,918,161 & 150,516 & 7.4 & 220,500 & 1,819,209 & 5,854\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Exact computation on the whole graph and on the pruned graph (time in seconds, peak memory in GB). Both give the same features, hence the same cycle-account AUC and recall at 1\% false positives.}
+\label{tab:exact}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{1.5cm}p{1.2cm}p{0.7cm}p{1.4cm}p{1.2cm}p{1.4cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.2cm}}
+\toprule
+Set & Graph & $L_{\max}$ & Whole: time & Whole: peak & Pruned: time & Pruned: peak & Speed-up & AUC & Recall\\
+\midrule
+HI-Small & binary & 6 & 0.83 & 1.6 & 0.02 & 0.5 & 36 & 0.701 & 0.419\\
+HI-Small & binary & 12 & 4.74 & 4.4 & 0.03 & 0.6 & 165 & 0.987 & 1.000\\
+HI-Small & decayed & 6 & 0.49 & 1.3 & 0.01 & 0.5 & 47 & 0.701 & 0.411\\
+LI-Small & binary & 6 & 1.71 & 2.7 & 0.03 & 0.7 & 66 & 0.634 & 0.286\\
+LI-Small & binary & 12 & 9.32 & 8.0 & 0.03 & 0.7 & 285 & 0.724 & 0.469\\
+LI-Small & decayed & 6 & 1.08 & 2.2 & 0.01 & 0.7 & 72 & 0.626 & 0.265\\
+HI-Medium & binary & 6 & 22.89 & 15.7 & 0.13 & 2.5 & 172 & 0.678 & 0.388\\
+HI-Medium & binary & 12 & 572.18 & 16.4 & 0.28 & 2.6 & 2,048 & 0.934 & 0.916\\
+HI-Medium & decayed & 6 & 16.60 & 13.9 & 0.05 & 2.3 & 353 & 0.634 & 0.271\\
+LI-Medium & binary & 6 & 24.54 & 15.3 & 0.12 & 2.5 & 209 & 0.602 & 0.239\\
+LI-Medium & binary & 12 & 285.18 & 15.8 & 0.21 & 2.5 & 1,389 & 0.918 & 0.889\\
+LI-Medium & decayed & 6 & 15.66 & 13.8 & 0.04 & 2.3 & 389 & 0.558 & 0.120\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Exact computation and the estimators on the Medium sets, binary graph, $L_{\max}=12$: time (s), Spearman correlation with the exact score, cycle-account AUC and recall at 1\% false positives (mean $\pm$ standard deviation over three seeds for the estimators). $s$ is the number of probes or colours.}
+\label{tab:approx}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{1.3cm}p{0.9cm}p{0.6cm}p{0.9cm}p{0.6cm}p{1.6cm}p{1.6cm}p{0.9cm}p{0.6cm}p{1.6cm}p{1.6cm}}
+\toprule
+Method & Graph & $s$ & \multicolumn{4}{c}{HI-Medium} & \multicolumn{4}{c}{LI-Medium}\\
+ & & & Time & $\rho$ & AUC & Recall & Time & $\rho$ & AUC & Recall\\
+\midrule
+Exact & whole & -- & 572.18 & 1.00 & 0.934 & 0.916 & 285.18 & 1.00 & 0.918 & 0.889\\
+Exact & pruned & -- & 0.28 & 1.00 & 0.934 & 0.916 & 0.21 & 1.00 & 0.918 & 0.889\\
+Stochastic & whole & 16 & 0.81 & 0.27 & 0.591 $\pm$ 0.030 & 0.236 $\pm$ 0.006 & 0.80 & 0.28 & 0.573 $\pm$ 0.053 & 0.080 $\pm$ 0.049\\
+Stochastic & whole & 64 & 3.01 & 0.29 & 0.596 $\pm$ 0.018 & 0.223 $\pm$ 0.007 & 2.97 & 0.30 & 0.596 $\pm$ 0.016 & 0.100 $\pm$ 0.027\\
+Stochastic & whole & 256 & 12.11 & 0.30 & 0.616 $\pm$ 0.022 & 0.221 $\pm$ 0.010 & 12.18 & 0.31 & 0.546 $\pm$ 0.031 & 0.094 $\pm$ 0.009\\
+Stochastic & pruned & 16 & 0.14 & 0.53 & 0.601 $\pm$ 0.007 & 0.264 $\pm$ 0.008 & 0.14 & 0.57 & 0.570 $\pm$ 0.031 & 0.168 $\pm$ 0.020\\
+Stochastic & pruned & 64 & 0.30 & 0.54 & 0.642 $\pm$ 0.005 & 0.296 $\pm$ 0.009 & 0.27 & 0.57 & 0.611 $\pm$ 0.012 & 0.219 $\pm$ 0.013\\
+Stochastic & pruned & 256 & 0.94 & 0.54 & 0.661 $\pm$ 0.012 & 0.315 $\pm$ 0.009 & 0.80 & 0.57 & 0.614 $\pm$ 0.034 & 0.259 $\pm$ 0.013\\
+Probing & whole & 64 & 2.86 & 0.39 & 0.900 $\pm$ 0.002 & 0.313 $\pm$ 0.006 & 2.82 & 0.40 & 0.879 $\pm$ 0.003 & 0.111 $\pm$ 0.000\\
+Probing & whole & 256 & 10.43 & 0.45 & 0.907 $\pm$ 0.003 & 0.276 $\pm$ 0.005 & 10.30 & 0.46 & 0.905 $\pm$ 0.001 & 0.123 $\pm$ 0.005\\
+Probing & whole & 1024 & 40.79 & 0.53 & 0.920 $\pm$ 0.003 & 0.202 $\pm$ 0.003 & 40.28 & 0.54 & 0.931 $\pm$ 0.001 & 0.083 $\pm$ 0.005\\
+Probing & pruned & 64 & 0.32 & 0.64 & 0.943 $\pm$ 0.001 & 0.334 $\pm$ 0.004 & 0.25 & 0.67 & 0.953 $\pm$ 0.001 & 0.162 $\pm$ 0.009\\
+Probing & pruned & 256 & 0.80 & 0.72 & 0.944 $\pm$ 0.001 & 0.318 $\pm$ 0.006 & 0.63 & 0.76 & 0.958 $\pm$ 0.000 & 0.256 $\pm$ 0.009\\
+Probing & pruned & 1024 & 2.77 & 0.83 & 0.941 $\pm$ 0.001 & 0.468 $\pm$ 0.005 & 2.17 & 0.87 & 0.946 $\pm$ 0.009 & 0.299 $\pm$ 0.009\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Membership of a component of more than one node as a score: share of cycle and licit accounts that are members (\%), its cycle-account AUC, and the AUC of the exact walk score ($L_{\max}=12$ on the binary graph, $L_{\max}=6$ on the decayed graph) for comparison.}
+\label{tab:memb}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{1.4cm}p{0.8cm}p{0.8cm}p{0.9cm}p{0.9cm}p{0.8cm}p{0.8cm}p{0.9cm}p{0.9cm}}
+\toprule
+Set & \multicolumn{4}{c}{Binary graph} & \multicolumn{4}{c}{Decayed graph}\\
+ & Cycle & Licit & AUC & Walks & Cycle & Licit & AUC & Walks\\
+\midrule
+HI-Small & 100.0 & 5.9 & 0.970 & 0.987 & 100.0 & 0.9 & 0.995 & 0.701\\
+LI-Small & 100.0 & 4.9 & 0.975 & 0.724 & 100.0 & 1.1 & 0.995 & 0.626\\
+HI-Medium & 100.0 & 10.2 & 0.949 & 0.934 & 57.9 & 0.2 & 0.788 & 0.634\\
+LI-Medium & 100.0 & 9.5 & 0.953 & 0.918 & 76.9 & 0.4 & 0.883 & 0.558\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\caption{Hourly refresh of the exact features over the test period: mean and 95th-percentile time per hour on the pruned graph, mean time with reuse of unchanged components (ms), and mean time on the whole graph (s, every 24th hour).}
+\label{tab:inc}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{1.3cm}p{0.7cm}p{1.1cm}p{1.1cm}p{1.1cm}p{1.1cm}}
+\toprule
+Set & $L_{\max}$ & Pruned & Pruned p95 & Reuse & Whole (s)\\
+\midrule
+HI-Small & 6 & 20 & 22 & 42 & 0.82\\
+HI-Small & 12 & 26 & 29 & 45 & 4.46\\
+LI-Small & 6 & 25 & 28 & 57 & 1.59\\
+LI-Small & 12 & 32 & 37 & 63 & 9.25\\
+\bottomrule
+\end{tabular}
+\end{table}

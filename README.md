@@ -67,6 +67,8 @@ python -m venv .venv && .venv/bin/pip install -e .
 .venv/bin/python -I scripts/walks.py --all --names HI-Small     # every method, one process each
 .venv/bin/python -I scripts/walks.py --incremental HI-Small     # hourly refresh over the test window
 .venv/bin/python -I scripts/aggregate.py                        # results/summary.json, results/tables.md
+.venv/bin/python -I scripts/extras.py                           # results/hubs.json, results/membership.json (all four sets)
+.venv/bin/python -I scripts/figures.py                          # the paper's values, tables and figures
 ```
 
 Each run writes `results/runs/<NAME>_<graph>_L<Lmax>_<method>_<variant>_s<probes>_seed<seed>.json`.
@@ -78,7 +80,11 @@ Methods run one at a time in their own process, so the times and peak memory are
 scripts/prepare.py   parse <NAME>_Trans.csv and <NAME>_Patterns.txt into integer arrays
 scripts/walks.py     the four methods, the benchmark driver and the hourly-refresh study
 scripts/aggregate.py summary.json and tables.md from the per-run files
-results/             per-run JSON files, the hourly-refresh runs, summary.json and tables.md
+scripts/extras.py    hub degrees before and after pruning, and component membership as a score
+scripts/figures.py   every value, table and figure of the paper, with the paper's claims asserted
+results/             per-run JSON files, the hourly-refresh runs, summary.json, tables.md,
+                     hubs.json, membership.json, paper_values.json and paper_tables.tex
+figures/             tradeoff.png (time against cycle-account AUC) and refresh.png (hourly refresh)
 ```
 
 ## Licence

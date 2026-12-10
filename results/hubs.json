@@ -1,0 +1,30 @@
+{
+ "HI-Small": {
+  "max_deg": 14775,
+  "max_deg_pruned": 34,
+  "top1_deg": 14775,
+  "top1_kept": 0,
+  "sumsq_ratio": 1634.6579908405386
+ },
+ "LI-Small": {
+  "max_deg": 19727,
+  "max_deg_pruned": 16,
+  "top1_deg": 19727,
+  "top1_kept": 0,
+  "sumsq_ratio": 2932.349069148936
+ },
+ "HI-Medium": {
+  "max_deg": 58260,
+  "max_deg_pruned": 4791,
+  "top1_deg": 58260,
+  "top1_kept": 2,
+  "sumsq_ratio": 182.66522308336084
+ },
+ "LI-Medium": {
+  "max_deg": 58902,
+  "max_deg_pruned": 685,
+  "top1_deg": 58902,
+  "top1_kept": 0,
+  "sumsq_ratio": 1687.252685966981
+ }
+}
