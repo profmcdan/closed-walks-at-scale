@@ -1,0 +1,116 @@
+{
+ "name": "HI-Small",
+ "graph": "bin",
+ "L": 12,
+ "method": "probe",
+ "variant": "full",
+ "s": 64,
+ "seed": 2,
+ "N": 515088,
+ "nnz": 647939,
+ "n_scc": 23247,
+ "nnz_scc": 31411,
+ "time_test_s": 0.5371099160402082,
+ "time_train_s": 0.5291122500202619,
+ "rss_before_gb": 0.314507264,
+ "rss_peak_gb": 1.001570304,
+ "accuracy": {
+  "L2": {
+   "n_pos": 6683,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 13033,
+   "neg": 0
+  },
+  "L3": {
+   "n_pos": 748,
+   "rel_med": 0.0,
+   "rel_p90": 0.18188405797101795,
+   "flag_recall": 1.0,
+   "flag_false": 16990,
+   "neg": 0
+  },
+  "L4": {
+   "n_pos": 6729,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 20442,
+   "neg": 0
+  },
+  "L5": {
+   "n_pos": 781,
+   "rel_med": 0.0,
+   "rel_p90": 0.5,
+   "flag_recall": 1.0,
+   "flag_false": 24232,
+   "neg": 0
+  },
+  "L6": {
+   "n_pos": 6763,
+   "rel_med": 0.0,
+   "rel_p90": 0.6,
+   "flag_recall": 1.0,
+   "flag_false": 26570,
+   "neg": 0
+  },
+  "L7": {
+   "n_pos": 834,
+   "rel_med": 0.0,
+   "rel_p90": 1.0238095238095237,
+   "flag_recall": 1.0,
+   "flag_false": 30200,
+   "neg": 0
+  },
+  "L8": {
+   "n_pos": 6826,
+   "rel_med": 0.0,
+   "rel_p90": 1.0,
+   "flag_recall": 1.0,
+   "flag_false": 31962,
+   "neg": 0
+  },
+  "L9": {
+   "n_pos": 960,
+   "rel_med": 0.0,
+   "rel_p90": 8.0,
+   "flag_recall": 1.0,
+   "flag_false": 35378,
+   "neg": 0
+  },
+  "L10": {
+   "n_pos": 7010,
+   "rel_med": 0.0,
+   "rel_p90": 2.0,
+   "flag_recall": 1.0,
+   "flag_false": 36656,
+   "neg": 0
+  },
+  "L11": {
+   "n_pos": 1061,
+   "rel_med": 0.0,
+   "rel_p90": 23.615804216423413,
+   "flag_recall": 1.0,
+   "flag_false": 39695,
+   "neg": 0
+  },
+  "L12": {
+   "n_pos": 7159,
+   "rel_med": 0.0,
+   "rel_p90": 4.0,
+   "flag_recall": 1.0,
+   "flag_false": 40452,
+   "neg": 0
+  }
+ },
+ "spearman_monitor": 0.32751094534128805,
+ "downstream": {
+  "thr": 0.431640625,
+  "auc_cycle": 0.9162382303533365,
+  "auc_all": 0.6281206638888618,
+  "rec1_cycle": 0.27419354838709675,
+  "rec1_all": 0.1226715129486597,
+  "fpr_test": 0.02292804810909245
+ }
+}

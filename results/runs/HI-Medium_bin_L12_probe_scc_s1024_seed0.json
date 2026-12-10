@@ -1,0 +1,116 @@
+{
+ "name": "HI-Medium",
+ "graph": "bin",
+ "L": 12,
+ "method": "probe",
+ "variant": "scc",
+ "s": 1024,
+ "seed": 0,
+ "N": 2077023,
+ "nnz": 2998917,
+ "n_scc": 167625,
+ "nnz_scc": 260854,
+ "time_test_s": 2.7459593749954365,
+ "time_train_s": 0.9069996250327677,
+ "rss_before_gb": 1.10157824,
+ "rss_peak_gb": 2.562899968,
+ "accuracy": {
+  "L2": {
+   "n_pos": 56527,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 286,
+   "neg": 0
+  },
+  "L3": {
+   "n_pos": 9142,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 515,
+   "neg": 0
+  },
+  "L4": {
+   "n_pos": 56690,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 698,
+   "neg": 0
+  },
+  "L5": {
+   "n_pos": 9324,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 1307,
+   "neg": 0
+  },
+  "L6": {
+   "n_pos": 56888,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 1858,
+   "neg": 0
+  },
+  "L7": {
+   "n_pos": 9527,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 3150,
+   "neg": 0
+  },
+  "L8": {
+   "n_pos": 57153,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 4220,
+   "neg": 0
+  },
+  "L9": {
+   "n_pos": 9852,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 6594,
+   "neg": 0
+  },
+  "L10": {
+   "n_pos": 57629,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 8684,
+   "neg": 0
+  },
+  "L11": {
+   "n_pos": 10702,
+   "rel_med": 0.0,
+   "rel_p90": 7.0434696236028656e-06,
+   "flag_recall": 1.0,
+   "flag_false": 12811,
+   "neg": 0
+  },
+  "L12": {
+   "n_pos": 58930,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 15910,
+   "neg": 0
+  }
+ },
+ "spearman_monitor": 0.8332274826936671,
+ "downstream": {
+  "thr": 0.015625,
+  "auc_cycle": 0.9409607616093156,
+  "auc_all": 0.5991986163901641,
+  "rec1_cycle": 0.47320261437908495,
+  "rec1_all": 0.16193954464216334,
+  "fpr_test": 0.033326913155631986
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "name": "LI-Small",
+ "graph": "bin",
+ "L": 12,
+ "method": "probe",
+ "variant": "scc",
+ "s": 1024,
+ "seed": 1,
+ "N": 705907,
+ "nnz": 880800,
+ "n_scc": 26355,
+ "nnz_scc": 34135,
+ "time_test_s": 0.13847529201302677,
+ "time_train_s": 0.05265883298125118,
+ "rss_before_gb": 0.37552128,
+ "rss_peak_gb": 0.749060096,
+ "accuracy": {
+  "L2": {
+   "n_pos": 8890,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 25,
+   "neg": 0
+  },
+  "L3": {
+   "n_pos": 861,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 51,
+   "neg": 0
+  },
+  "L4": {
+   "n_pos": 8920,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 66,
+   "neg": 0
+  },
+  "L5": {
+   "n_pos": 876,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 97,
+   "neg": 0
+  },
+  "L6": {
+   "n_pos": 8965,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 95,
+   "neg": 0
+  },
+  "L7": {
+   "n_pos": 888,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 134,
+   "neg": 0
+  },
+  "L8": {
+   "n_pos": 8991,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 177,
+   "neg": 0
+  },
+  "L9": {
+   "n_pos": 975,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 256,
+   "neg": 0
+  },
+  "L10": {
+   "n_pos": 9094,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 298,
+   "neg": 0
+  },
+  "L11": {
+   "n_pos": 1041,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 425,
+   "neg": 0
+  },
+  "L12": {
+   "n_pos": 9152,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 486,
+   "neg": 0
+  }
+ },
+ "spearman_monitor": 0.9313663929852979,
+ "downstream": {
+  "thr": 0.0,
+  "auc_cycle": 0.753803756414693,
+  "auc_all": 0.5807202425207144,
+  "rec1_cycle": 0.5306122448979592,
+  "rec1_all": 0.17963224893917965,
+  "fpr_test": 0.018137401432768128
+ }
+}

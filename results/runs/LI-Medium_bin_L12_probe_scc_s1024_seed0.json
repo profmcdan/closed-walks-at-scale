@@ -1,0 +1,116 @@
+{
+ "name": "LI-Medium",
+ "graph": "bin",
+ "L": 12,
+ "method": "probe",
+ "variant": "scc",
+ "s": 1024,
+ "seed": 0,
+ "N": 2032095,
+ "nnz": 2918161,
+ "n_scc": 150516,
+ "nnz_scc": 220500,
+ "time_test_s": 2.210877083009109,
+ "time_train_s": 0.6791516249650158,
+ "rss_before_gb": 1.082687488,
+ "rss_peak_gb": 2.495561728,
+ "accuracy": {
+  "L2": {
+   "n_pos": 55424,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 236,
+   "neg": 0
+  },
+  "L3": {
+   "n_pos": 8422,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 412,
+   "neg": 0
+  },
+  "L4": {
+   "n_pos": 55469,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 519,
+   "neg": 0
+  },
+  "L5": {
+   "n_pos": 8503,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 896,
+   "neg": 0
+  },
+  "L6": {
+   "n_pos": 55644,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 1184,
+   "neg": 0
+  },
+  "L7": {
+   "n_pos": 8618,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 1885,
+   "neg": 0
+  },
+  "L8": {
+   "n_pos": 55668,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 2520,
+   "neg": 0
+  },
+  "L9": {
+   "n_pos": 8814,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 3835,
+   "neg": 0
+  },
+  "L10": {
+   "n_pos": 55992,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 5022,
+   "neg": 0
+  },
+  "L11": {
+   "n_pos": 9299,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 7376,
+   "neg": 0
+  },
+  "L12": {
+   "n_pos": 56660,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 9306,
+   "neg": 0
+  }
+ },
+ "spearman_monitor": 0.8736107851438886,
+ "downstream": {
+  "thr": 0.0078125,
+  "auc_cycle": 0.9510661780058067,
+  "auc_all": 0.6101477669893958,
+  "rec1_cycle": 0.3076923076923077,
+  "rec1_all": 0.22059376174370537,
+  "fpr_test": 0.033040239338662104
+ }
+}

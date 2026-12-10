@@ -1,0 +1,68 @@
+{
+ "name": "HI-Small",
+ "graph": "dec",
+ "L": 6,
+ "method": "probe",
+ "variant": "scc",
+ "s": 1024,
+ "seed": 2,
+ "N": 515088,
+ "nnz": 483972,
+ "n_scc": 4086,
+ "nnz_scc": 4486,
+ "time_test_s": 0.01904737501172349,
+ "time_train_s": 0.030448416946455836,
+ "rss_before_gb": 0.314523648,
+ "rss_peak_gb": 0.542425088,
+ "accuracy": {
+  "L2": {
+   "n_pos": 3894,
+   "rel_med": 0.0,
+   "rel_p90": 0.0,
+   "flag_recall": 1.0,
+   "flag_false": 2,
+   "neg": 0
+  },
+  "L3": {
+   "n_pos": 370,
+   "rel_med": 0.0,
+   "rel_p90": 1.6828547315420175e-16,
+   "flag_recall": 1.0,
+   "flag_false": 0,
+   "neg": 0
+  },
+  "L4": {
+   "n_pos": 3930,
+   "rel_med": 0.0,
+   "rel_p90": 1.8114153536784965e-16,
+   "flag_recall": 1.0,
+   "flag_false": 0,
+   "neg": 0
+  },
+  "L5": {
+   "n_pos": 371,
+   "rel_med": 0.0,
+   "rel_p90": 1.9186809475723607e-16,
+   "flag_recall": 1.0,
+   "flag_false": 0,
+   "neg": 0
+  },
+  "L6": {
+   "n_pos": 3926,
+   "rel_med": 0.0,
+   "rel_p90": 1.9615284268017674e-16,
+   "flag_recall": 1.0,
+   "flag_false": 2,
+   "neg": 0
+  }
+ },
+ "spearman_monitor": 0.9999999736465293,
+ "downstream": {
+  "thr": 0.0,
+  "auc_cycle": 0.7006229710351825,
+  "auc_all": 0.5350571371667394,
+  "rec1_cycle": 0.4112903225806452,
+  "rec1_all": 0.07905497501135847,
+  "fpr_test": 0.00905151117322379
+ }
+}
